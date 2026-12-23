@@ -200,4 +200,4 @@ deliberately synchronous. [`../CLAUDE.md`](../CLAUDE.md) flags this and it is no
 See also [`deployment-security.md`](deployment-security.md).
 
 ---
-_Last updated: 2026-11-10 · reflects v1.0.1_
+_Last updated: 2026-12-23 · reflects v1.0.2_

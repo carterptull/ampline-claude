@@ -128,7 +128,7 @@ copy the runtime or write the file.
 |---|---|---|
 | Directory | `ampline-claude` | repo name as Claude Code reports it, falls back to the folder name |
 | Git | `⎇ main ↑2 ●` | branch, ahead/behind, dirty (`●`) or clean (`✓`). `✓` means no *tracked* changes, see below |
-| Model + effort | `Opus 5.5 · high` | the 20-step wheel, see below |
+| Model + effort | `Opus 5.6 · high` | the 20-step wheel, see below |
 | Context | `C34 ███░░░░░` | context-window usage, green→red. Reflects the last completed API call, see below |
 | 5-hour usage | `H93 ┃██████░ ↺ 4h28m` | rate-limit window, with reset countdown and a pace marker (`┃`). Subscription accounts only, see below |
 | Weekly usage | `W17 █░░░┃░░░ ↺ 2d23h` | same shape, 7-day window. Subscription accounts only, see below |
@@ -139,7 +139,7 @@ copy the runtime or write the file.
 A full line looks like:
 
 ```
-ampline-claude │ ⎇ main ✓ │ Opus 5.5 · high │ C34 ███░░░░░ │ H93 ┃██████░ ↺ 4h28m │ W17 █░░░┃░░░ ↺ 2d23h │ $12.47 +2412/-1 │ #1
+ampline-claude │ ⎇ main ✓ │ Opus 5.6 · high │ C34 ███░░░░░ │ H93 ┃██████░ ↺ 4h28m │ W17 █░░░┃░░░ ↺ 2d23h │ $12.47 +2412/-1 │ #1
 ```
 
 Wraps to two lines automatically when it doesn't fit `COLUMNS`.
@@ -178,16 +178,16 @@ Blue → cyan → green → yellow → orange → red → pink → violet → pu
 | 2 | Haiku 5.5 | high | azure | `#5D8EE8` |
 | 3 | Haiku 5.5 | xhigh | sky blue | `#6DA3E8` |
 | 4 | Haiku 5.5 | max | light blue | `#7DB8E8` |
-| 5 | Sonnet 5.5 | low | cyan | `#5CE8D0` |
-| 6 | Sonnet 5.5 | medium | teal | `#4AC98C` |
-| 7 | Sonnet 5.5 | high | green | `#7ACC3D` |
-| 8 | Sonnet 5.5 | xhigh | yellow-green | `#C4CC3D` |
-| 9 | Sonnet 5.5 | max | yellow | `#E8B23D` |
-| 10 | Opus 5.5 | low | light orange | `#E8963D` |
-| 11 | Opus 5.5 | medium | orange | `#E8763D` |
-| 12 | Opus 5.5 | high | red-orange | `#E85A3D` |
-| 13 | Opus 5.5 | xhigh | red | `#E8433D` |
-| 14 | Opus 5.5 | max | deep red | `#D8203D` |
+| 5 | Sonnet 5.6 | low | cyan | `#5CE8D0` |
+| 6 | Sonnet 5.6 | medium | teal | `#4AC98C` |
+| 7 | Sonnet 5.6 | high | green | `#7ACC3D` |
+| 8 | Sonnet 5.6 | xhigh | yellow-green | `#C4CC3D` |
+| 9 | Sonnet 5.6 | max | yellow | `#E8B23D` |
+| 10 | Opus 5.6 | low | light orange | `#E8963D` |
+| 11 | Opus 5.6 | medium | orange | `#E8763D` |
+| 12 | Opus 5.6 | high | red-orange | `#E85A3D` |
+| 13 | Opus 5.6 | xhigh | red | `#E8433D` |
+| 14 | Opus 5.6 | max | deep red | `#D8203D` |
 | 15 | Fable 5.2 | low | light pink | `#E88CC8` |
 | 16 | Fable 5.2 | medium | pink | `#E85CB3` |
 | 17 | Fable 5.2 | high | violet | `#C43DE8` |
@@ -198,7 +198,7 @@ Haiku 5.5 reports effort, so it runs from a deeper blue at `low` up to the light
 `max`. Haiku 4.5, or any Haiku that sends no effort data, has nothing to grade, so it stays a
 flat `#7DB8E8`, the same color as Haiku 5.5 `max`. For every other family, missing effort
 falls back to that family's `high` color. Models are matched on family, so a point release
-such as Sonnet 5.5 or Opus 5.5 uses its family's colors.
+such as Sonnet 5.6 or Opus 5.6 uses its family's colors.
 
 Every effort level renders un-bold except `max`, which is bold. It's the one effort level
 loud enough to earn it.

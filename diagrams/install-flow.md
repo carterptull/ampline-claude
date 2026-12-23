@@ -205,4 +205,4 @@ removes the runtime copy and cache (unless a foreign entry remains, above) and s
 `settings.json.backup.*` files are left alone.
 
 ---
-_Last updated: 2026-11-10 · reflects v1.0.1_
+_Last updated: 2026-12-23 · reflects v1.0.2_
