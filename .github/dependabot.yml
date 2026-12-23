@@ -1,0 +1,10 @@
+version: 2
+updates:
+  # Routine version updates, on top of the repo-level security alerts already enabled.
+  # Only GitHub Actions: the package has no npm dependencies.
+  # Never merge these PRs (that would add dependabot[bot] as a contributor). Re-apply the bump
+  # on a Carter branch, then close the bot PR with a link to it.
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly

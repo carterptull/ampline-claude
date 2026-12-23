@@ -18,6 +18,7 @@ A small release for the Sonnet 5.6 and Opus 5.6 models. Nothing in the renderer 
 
 ### Added
 - Sonnet 5.6 and Opus 5.6 fixtures and tests at `medium` effort, so their family colors are checked and not assumed.
+- A Dependabot config that watches the GitHub Actions used in CI. The package has no npm dependencies to watch.
 
 ## [1.0.1] - 2026-11-10
 
