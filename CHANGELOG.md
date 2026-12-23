@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-23
+
+A small release for the Sonnet 5.6 and Opus 5.6 models. Nothing in the renderer changed: colors come from the model family (Haiku, Sonnet, Opus, Fable), not the version, so both already rendered correctly.
+
+### Changed
+- The README examples and color wheel table now list Sonnet 5.6 and Opus 5.6 (they said 5.5). The colors are unchanged.
+- The README preview image shows the current models, the pace marker and the reset countdowns.
+- A code comment no longer calls `high` Claude Code's default effort level. A payload with no effort level still uses the family's `high` color.
+
+### Added
+- Sonnet 5.6 and Opus 5.6 fixtures and tests at `medium` effort, so their family colors are checked and not assumed.
+
 ## [1.0.1] - 2026-11-10
 
 A small release for the Fable 5.2 model. Nothing in the renderer changed: colors come from the model family (Haiku, Sonnet, Opus, Fable), not the version, so Fable 5.2 already rendered correctly.

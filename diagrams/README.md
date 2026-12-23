@@ -58,4 +58,4 @@ A routine fix or copy change doesn't need a diagram update.
 - Verify by viewing the rendered file on github.com. Reading the source is not verification.
 
 ---
-_Last updated: 2026-11-10 · reflects v1.0.1_
+_Last updated: 2026-12-23 · reflects v1.0.2_
