@@ -93,6 +93,8 @@ const EXPECTATIONS = {
   'opus-xhigh.json':           { expect: ['xhigh'], refute: ['NaN'] },
   'fable-max.json':            { expect: ['max'], refute: ['NaN'] },
   'fable-5-2-high.json':       { expect: ['Fable 5.2', 'high', '\x1b[38;2;196;61;232m'], refute: ['NaN'] },
+  'sonnet-5-6-medium.json':    { expect: ['Sonnet 5.6', 'medium', '\x1b[38;2;74;201;140m'], refute: ['NaN'] },
+  'opus-5-6-medium.json':      { expect: ['Opus 5.6', 'medium', '\x1b[38;2;232;118;61m'], refute: ['NaN'] },
   'unknown-model.json':        { refute: ['NaN', 'undefined'] },
   'no-rate-limits.json':       { refute: ['↺', 'NaN', 'undefined'] },
   'five-hour-only.json':       { expect: ['H'], refute: ['NaN'] },
