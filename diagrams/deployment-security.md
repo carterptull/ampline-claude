@@ -11,7 +11,7 @@ anything that could make a statusline read a secret or reach the network. The fu
 ```mermaid
 flowchart TB
     dev["Branch on a<br/>developer machine"] -->|"git push"| gh["GitHub"]
-    gh -->|"every push, and pull_request"| ci
+    gh -->|"pull_request, and push to main"| ci
 
     subgraph ci["CI: .github/workflows/ci.yml · permissions: contents read"]
         direction LR
