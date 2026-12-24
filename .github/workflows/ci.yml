@@ -1,8 +1,10 @@
 name: ci
 
+# Branches are tested through their pull request. Running on their pushes too would run every
+# job twice and take twice the macOS runners, which GitHub sometimes runs short of.
 on:
   push:
-    branches: ['**']
+    branches: [main]
   pull_request:
 
 permissions:

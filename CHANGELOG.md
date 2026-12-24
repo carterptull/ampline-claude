@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- CI runs once per pull request and once per merge to `main`. It also ran on every branch push, which repeated each pull request's jobs and used twice the macOS runners.
+
 ## [1.0.2] - 2026-12-23
 
 A small release for the Sonnet 5.6 and Opus 5.6 models. Nothing in the renderer changed: colors come from the model family (Haiku, Sonnet, Opus, Fable), not the version, so both already rendered correctly.
